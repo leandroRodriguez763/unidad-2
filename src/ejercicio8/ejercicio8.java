@@ -5,17 +5,20 @@ import java.util.Scanner;
 public class ejercicio8 {
 
 	public static void main(String[] args) {
-        int edadAlumno = 0;
+
         Scanner entrada = new Scanner(System.in);
         
+        int edadAlumno = 0;
         int cantAlumnos = 0;
-
         String nombreAlumno = null;
+        int Elección = 0;
         
+        while (Eleccion != 3)
         System.out.println("Elija una de las opciones:");
 		System.out.println("1- Registrar alumnos");
 		System.out.println("2- Mostrar cantidad de inscriptos");
-		char Elección = entrada.next().charAt(0);
+		System.out.println("3- Salir");
+		Elección = entrada.next().charAt(0);
 		
 		//Eleccion del usuario
 		switch (Elección) {
@@ -46,11 +49,7 @@ public class ejercicio8 {
 		//Caso 2: Muestra los nombres de los alumno inscriptos que indico el usuario
 			case '2':
 				for (int i = 0; i < cantAlumnos; i++ ) {
-				System.out.println("Alumnos Inscriptos:");
-				System.out.println("Alumnos: " + nombreAlumno);
-					if ( nombreAlumno.isBlank() ) {
-						System.err.println("No deje espacio en blanco en un nombre. Intentelo de nuevo");
-					}
+				System.out.println("Cantidad de alumnos: " + cantAlumnos);
 				}								break;
 			default:
 				System.out.println("Error");
